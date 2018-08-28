@@ -6,7 +6,7 @@ As a software API (vs a wire protocol) it is important to have PC/SC drivers for
 Thus, searching for the [known reader list of the free and open source CCID driver for Linux and macOS](https://ccid.apdu.fr/ccid/features.html) might be a good start.
 
 - A good and affordable reader could be Feitian R502-CL
-  - https://www.ftsafe.com/Products/reader/Contactless.=
+  - https://www.ftsafe.com/Products/reader/Contactless
 - Another popular option is ACS 1252U 
   - https://www.acs.com.hk/en/products/342/acr1252u-usb-nfc-reader-iii-nfc-forum-certified-reader/.
 - Proprietary features (reading Mifare Classic, RF protocol tweaks etc) of contactless readers are often accessed via pseudo-APDUs sent either via [SCardControl](https://pcsclite.apdu.fr/api/group__API.html#gac3454d4657110fd7f753b2d3d8f4e32f) (direct to readers) or [SCardTransmit](https://docs.microsoft.com/en-us/windows/desktop/api/winscard/nf-winscard-scardtransmit) (to a connected card)
