@@ -1,4 +1,4 @@
-> This mini-howto is for connecting 13.65MHz Type A or B ISO 14443-4 devices to a desktop PC with a USB reader
+> This mini-howto is for connecting 13.65MHz Type A or B ISO 14443-4 devices to a desktop PC with a USB reader, not applicable to other RFID standards or frequencies
 
 The main standard for smart card readers on Desktop computers is [PC/SC](https://en.wikipedia.org/wiki/PC/SC) (also used by [javax.smartcardio](https://docs.oracle.com/javase/8/docs/jre/api/security/smartcardio/spec/javax/smartcardio/package-summary.html) in Java).
 
