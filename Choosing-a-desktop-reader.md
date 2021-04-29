@@ -23,8 +23,9 @@ Create `sysreport.sh` containing the following:
 exec > sysreport.txt 2>&1
 uname -a
 sw_vers
+/usr/sbin/system_profiler SPHardwareDataType
 java -version
-system_profiler SPUSBDataType
+/usr/sbin/system_profiler SPUSBDataType
 ls -lR /usr/local/libexec/SmartCardServices /usr/libexec/SmartCardServices
 ```
 
