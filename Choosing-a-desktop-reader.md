@@ -13,3 +13,19 @@ Thus, searching for the [known reader list of the free and open source CCID driv
 
 Proprietary features (reading Mifare Classic, RF protocol tweaks etc) of contactless readers are often accessed via pseudo-APDUs sent either via [SCardControl](https://pcsclite.apdu.fr/api/group__API.html#gac3454d4657110fd7f753b2d3d8f4e32f) (direct to readers) or [SCardTransmit](https://docs.microsoft.com/en-us/windows/desktop/api/winscard/nf-winscard-scardtransmit) (to a powered card). To access low level features - if supported by the reader device - please check the specification and/or user manual of the device for further assistance.
 
+
+## Reader issues debugging: macOS(X)
+
+Create `sysreport.sh` containing the following:
+```sh
+#!/bin/bash
+
+exec > sysreport.txt 2>&1
+uname -a
+sw_vers
+java -version
+system_profiler SPUSBDataType
+ls -lR /usr/local/libexec/SmartCardServices /usr/libexec/SmartCardServices
+```
+
+Run `bash sysreport.sh` and send the resulting `sysreport.txt`
